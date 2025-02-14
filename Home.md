@@ -2,12 +2,12 @@ Welcome to the The-Single-Repository-of-Truth wiki!
 
 # Misión
 
-Diseñamos y ejecutamos **soluciones tecnológicas** de vanguardia que optimizan procesos, impulsan la transformación digital y fortalecen la competitividad de nuestros clientes. Nuestro enfoque combina **metodologías ágiles**, **calidad** y **seguridad**, aprovechando la innovación y el talento multidisciplinario para **crear productos escalables y sostenibles**. Todo ello, con el compromiso de brindar transparencia, ética profesional y un alto valor agregado en cada iniciativa.
+Diseñamos y ejecutamos **soluciones tecnológicas** de vanguardia, impulsando la transformación digital, optimizando procesos y fortaleciendo la competitividad de nuestros clientes. Nuestro enfoque combina **metodologías ágiles**, **calidad** y **seguridad**, aprovechando la innovación y el talento multidisciplinario para **crear productos escalables y sostenibles**. Todo ello, con el compromiso de brindar transparencia, ética profesional y un alto valor agregado en cada iniciativa.
 
 # Visión
 
 **Visión 2035**  
-Para el año 2035, nos consolidamos como el **referente global** en la **creación e implementación de soluciones tecnológicas** que **resuelven problemas complejos** y potencian el crecimiento de empresas en diversos sectores. Somos reconocidos por nuestro **compromiso con la innovación, la excelencia técnica y la sostenibilidad**, siendo socios estratégicos que **anticipan las necesidades** del mercado y ofrecen un entorno colaborativo, ético y en constante evolución.
+Para el año 2035, nos consolidamos como el **referente de México** en la **creación e implementación de soluciones tecnológicas** que **resuelven problemas complejos** y potencian el crecimiento de empresas en diversos sectores. Somos reconocidos por nuestro **compromiso con la innovación, la excelencia técnica y la sostenibilidad**, siendo socios estratégicos que **anticipan las necesidades** del mercado y ofrecen un entorno colaborativo, ético y en constante evolución.
 
 # Valores
 
