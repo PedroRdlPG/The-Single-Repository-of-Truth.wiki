@@ -2,7 +2,7 @@ Welcome to the The-Single-Repository-of-Truth wiki!
 
 # Misión
 
-En la **Oficina de Planeación y Desarrollo**, diseñamos y ejecutamos **soluciones tecnológicas y planes de proyecto** de vanguardia que optimizan procesos, impulsan la transformación digital y fortalecen la competitividad de nuestros clientes. Nuestro enfoque combina **metodologías ágiles**, **calidad** y **seguridad**, aprovechando la innovación y el talento multidisciplinario para **crear productos escalables y sostenibles**. Todo ello, con el compromiso de brindar transparencia, ética profesional y un alto valor agregado en cada iniciativa.
+Diseñamos y ejecutamos **soluciones tecnológicas y planes de proyecto** de vanguardia que optimizan procesos, impulsan la transformación digital y fortalecen la competitividad de nuestros clientes. Nuestro enfoque combina **metodologías ágiles**, **calidad** y **seguridad**, aprovechando la innovación y el talento multidisciplinario para **crear productos escalables y sostenibles**. Todo ello, con el compromiso de brindar transparencia, ética profesional y un alto valor agregado en cada iniciativa.
 
 # Visión
 
