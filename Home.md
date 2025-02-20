@@ -1,23 +1,28 @@
 # Wiki de la Oficina de Planeación y Desarrollo de Proyectos
 
+Este documento reúne la información esencial para describir la **Misión**, **Visión** y **Valores** de la oficina, la **estructura del equipo**, la **descripción y alcance** del proyecto en curso para nuestro socio (AutoZone), así como la **necesidad (reto) a resolver** y los **objetivos** que guiarán el desarrollo.
+
 ---
 
-## 1. Análisis y Descripción del Problema
+## 1. Descripción del Reto y Análisis del Problema
 
-Actualmente, el equipo de AutoZone emplea **procedimientos manuales** y dispersos para ejecutar tareas repetitivas (borrar cachés, obtener datos de productos/servicios, generar facturas, etc.). Esto se traduce en:
+En **AutoZone**, los desarrolladores internos gestionan múltiples _endpoints_ para integrar diferentes sistemas, procesos y servicios dentro de la empresa. Sin embargo, muchos usuarios no técnicos, como personal de negocio, analistas y testers, necesitan interactuar con estas APIs para realizar consultas o pruebas.
 
-- **Pérdida de tiempo y eficiencia**, debido a la necesidad de acceder a distintos sistemas y hacer validaciones manuales.  
-- **Mayor probabilidad de error**, dado que parte del trabajo se realiza de forma repetitiva o con métodos propensos a fallos.  
-- **Sobrecarga en el equipo de desarrollo y Project Manager**, quienes atienden constantemente solicitudes operativas de bajo valor agregado.
+- **Reto Principal**  
+  Diseñar una solución accesible y eficiente que permita a usuarios no técnicos **interactuar con los endpoints de AutoZone** sin necesidad de conocimientos avanzados, reduciendo la carga sobre los desarrolladores y optimizando el flujo de trabajo dentro de la empresa.
 
-La necesidad principal es **optimizar y automatizar** estos procesos rutinarios para que el personal pueda enfocarse en tareas estratégicas.
+- **Problemas Identificados**  
+  1. **Pérdida de tiempo y eficiencia** al tener que recurrir a desarrolladores para tareas de integración o pruebas.  
+  2. **Sobrecarga en el equipo de desarrollo** y en el Project Manager, que atienden solicitudes operativas de bajo valor agregado.  
+  3. **Mayor probabilidad de error** en la ejecución manual de tareas repetitivas o no sistematizadas.
 
 ---
 
 ## 2. Misión, Visión y Valores
 
 ### Misión
-En la **Oficina de Planeación y Desarrollo**, diseñamos y ejecutamos **soluciones tecnológicas y planes de proyecto** de vanguardia que optimizan procesos, impulsan la transformación digital y fortalecen la competitividad de nuestros clientes. Nuestro enfoque combina **metodologías ágiles**, **calidad** y **seguridad**, aprovechando la innovación y el talento multidisciplinario para **crear productos escalables y sostenibles**. Todo ello, con el compromiso de brindar transparencia, ética profesional y un alto valor agregado en cada iniciativa.
+> **Nuestra misión es diseñar y ejecutar soluciones tecnológicas innovadoras que impulsen la transformación digital de nuestros clientes.**  
+A través de metodologías ágiles, estándares de calidad y seguridad, optimizamos procesos y fortalecemos su competitividad, garantizando transparencia, ética y un alto valor agregado en cada proyecto.
 
 ### Visión (Visión 2035)
 Para el año 2035, nos consolidamos como el **referente global** en la **creación e implementación de soluciones tecnológicas** que **resuelven problemas complejos** y potencian el crecimiento de empresas en diversos sectores. Somos reconocidos por nuestro **compromiso con la innovación, la excelencia técnica y la sostenibilidad**, siendo socios estratégicos que **anticipan las necesidades** del mercado y ofrecen un entorno colaborativo, ético y en constante evolución.
@@ -43,75 +48,99 @@ Para el año 2035, nos consolidamos como el **referente global** en la **creaci�
 
 ## 3. Estructura de la Oficina (Roles y Responsabilidades)
 
-Nuestra Oficina de Planeación y Desarrollo está conformada por los siguientes roles:
-
-- **Director/a de Proyectos**  
-  - Define la estrategia global de proyectos, establece prioridades y asegura la alineación con la visión y objetivos de la oficina.
-
-- **Project Manager (PM)**  
+- **Project Manager: Pedro**  
   - Gestiona los recursos, tiempos y costos del proyecto.  
   - Coordina las actividades diarias y facilita la comunicación entre el equipo y el cliente.
 
-- **Team Lead de Desarrollo**  
-  - Encargado/a de la arquitectura técnica y las decisiones de implementación.  
-  - Lidera al equipo de desarrolladores, asigna tareas y revisa la calidad del código.
+- **Business Process Analyst: Gil**  
+  - Elicita, analiza y documenta los procesos de negocio que requieren automatización o mejora.  
+  - Traduce las necesidades de negocio en requerimientos detallados.
 
-- **Desarrolladores (Frontend / Backend / Full Stack)**  
-  - Implementan las funcionalidades del sistema, integraciones con GCP y trabajan de cerca con el Team Lead y el PM para cumplir los requerimientos.
+- **System Analyst: Said**  
+  - Profundiza en las necesidades técnicas y funcionales del sistema.  
+  - Define la viabilidad y estructura de los componentes de software en colaboración con el arquitecto.
 
-- **Ingeniero/a de Calidad (QA)**  
-  - Diseña, planifica y ejecuta pruebas para garantizar el cumplimiento de los requerimientos y la calidad final.  
-  - Gestiona la estrategia de pruebas automatizadas y manuales.
+- **Software Architect: Diego**  
+  - Diseña la arquitectura técnica y toma decisiones sobre patrones de diseño y tecnologías a emplear.  
+  - Asegura la escalabilidad y mantenibilidad de la solución.
 
-- **Analista de Negocio / Requerimientos**  
-  - Elicita y documenta las necesidades del cliente.  
-  - Ayuda a traducir necesidades de negocio en requerimientos funcionales y no funcionales.
+- **Test Manager: Sergio**  
+  - Lidera la estrategia de pruebas y coordina al equipo de QA.  
+  - Garantiza la calidad final del producto con planes de prueba funcionales y no funcionales.
 
-- **Especialista en Infraestructura / DevOps**  
-  - Asegura la integración con los servicios de GCP, monitoreo y despliegues eficientes.  
-  - Gestiona la configuración de entornos y la seguridad de la infraestructura (VPN, dominios, etc.).
+- **Process Engineer: Diego**  
+  - Se encarga de la definición, documentación y optimización de procesos de desarrollo e implementación.  
+  - Trabaja en conjunto con el Project Manager y el Software Architect para alinear procesos y tecnología.
 
-Cada rol trabaja de manera **colaborativa y ágil**, siguiendo los lineamientos metodológicos y las buenas prácticas definidas por la oficina.
+Cada rol trabaja de manera **colaborativa y ágil**, siguiendo los lineamientos metodológicos y las mejores prácticas definidas por la oficina.
 
 ---
 
 ## 4. Descripción y Alcance del Proyecto
 
 ### 4.1. Socio Propietario y Necesidad a Resolver
-El **socio propietario** del proyecto es **AutoZone**, una empresa enfocada en la venta y distribución de refacciones y servicios automotrices. Requiere **automatizar y centralizar** diversas tareas repetitivas (borrado de cachés, obtención de datos, generación de facturas y cotizaciones) para reducir la carga operativa y los tiempos de respuesta.
+El **socio propietario** del proyecto es **AutoZone**, una empresa enfocada en la venta y distribución de refacciones y servicios automotrices. Requiere **automatizar y centralizar** tareas repetitivas (como borrado de cachés, consultas a APIs, generación de facturas y cotizaciones) para reducir la carga operativa y los tiempos de respuesta de sus equipos.
 
 ### 4.2. Alcance
 El proyecto busca:
 
-1. **Automatizar** la ejecución de tareas sencillas y recurrentes para disminuir tiempos de espera y errores manuales.  
-2. **Brindar** una herramienta escalable que permita **unificar** procesos futuros adicionales (más allá de los contemplados en la primera fase).  
-3. **Disminuir** la carga de trabajo innecesaria para desarrolladores y el project manager, liberando tiempo para actividades más estratégicas.  
-4. **Integrar** la aplicación con Google Cloud Platform (GCP) para gestión de datos, borrado de cachés y monitoreo de servicios.  
-5. **Implementar** un nivel de seguridad robusto a través de **VPN** y **dominio específico**.
+1. **Brindar una solución accesible** a usuarios no técnicos, que facilite la interacción con los distintos endpoints de AutoZone.  
+2. **Disminuir** la carga de trabajo en el equipo de desarrollo, liberando tiempo para actividades de mayor valor.  
+3. **Implementar** un nivel de seguridad robusto (VPN, dominio específico, autenticación) e integrar la aplicación con Google Cloud Platform (GCP).  
+4. **Escalar** la infraestructura para soportar futuros servicios y demandas sin afectar la eficiencia operativa.
 
 ---
 
-## 5. Objetivos SMART
+## 5. Objetivos del Proyecto
 
-1. **Reducir el Tiempo de Tareas Repetitivas**  
-   - **Específico:** Disminuir la ejecución de tareas CRUD y borrado de caché.  
-   - **Medible:** Pasar de un promedio de 15 minutos a 5 minutos por tarea.  
-   - **Alcanzable:** Centralizando las operaciones en un solo sistema con flujos automatizados.  
-   - **Relevante:** Ahorra costos y tiempo, permitiendo a los equipos enfocarse en tareas de alto valor.  
-   - **Tiempo:** Lograr la reducción en un plazo de 3 meses desde el primer despliegue.
+1. **Aumento de Productividad**  
+   - Liberar tiempo para actividades estratégicas y de mayor valor dentro de la organización.  
+   - Reducir la dependencia del equipo de desarrollo en un 40% para tareas operativas.
 
-2. **Mejorar la Eficiencia Operativa del Equipo**  
-   - **Específico:** Unificar procesos en un panel único para generación de cotizaciones, facturas e informes.  
-   - **Medible:** Alcanzar una adopción del 80% de los empleados de AutoZone durante el primer semestre de 2025.  
-   - **Alcanzable:** Capacitación interna, diseño UX/UI intuitivo y asegurando que la aplicación cumpla los requisitos de negocio.  
-   - **Relevante:** Impacta directamente en la satisfacción y la productividad del equipo, reduciendo la dependencia de otros sistemas.  
-   - **Tiempo:** 6 meses después de la puesta en marcha oficial.
+2. **Integración en 4 Meses**  
+   - Completar la implementación de la solución en un plazo de 4 meses, mejorando eficiencia y coherencia en procesos internos.  
+   - Coordinar con los distintos equipos de AutoZone para lograr una adopción fluida.
 
-3. **Incrementar la Confiabilidad del Sistema**  
-   - **Específico:** Implementar logs, auditorías y seguridad (VPN, dominio) para reducir al mínimo accesos no autorizados.  
-   - **Medible:** Alcanzar menos de un 1% de intentos fallidos de acceso al mes, según los registros de auditoría.  
-   - **Alcanzable:** A través de roles definidos, monitoreo constante y herramientas de GCP.  
-   - **Relevante:** Asegura la protección de la información sensible y la continuidad del negocio.  
+3. **Reducción de Carga de Trabajo**  
+   - Minimizar el esfuerzo manual innecesario en el equipo de desarrollo.  
+   - Apoyar a personal de negocio y testers para que realicen sus pruebas y consultas de manera autónoma.
+
+4. **Escalabilidad**  
+   - Preparar la infraestructura para soportar futuras mejoras y un crecimiento sostenido.  
+   - Mantener niveles de rendimiento óptimos (tiempos de respuesta y disponibilidad).
+
+---
+
+## 6. Objetivos SMART
+
+1. **Disminuir Tiempo de Tareas Repetitivas**  
+   - **Específico:** Reducir el tiempo de ejecución de tareas CRUD y borrado de caché.  
+   - **Medible:** Pasar de un promedio de 15 a 5 minutos por tarea.  
+   - **Alcanzable:** Unificando las operaciones en un solo sistema accesible a usuarios no técnicos.  
+   - **Relevante:** Ahorra costos y tiempo, liberando recursos humanos para tareas de mayor valor.  
+   - **Tiempo:** Conseguir la meta en 3 meses después del primer despliegue.
+
+2. **Mejorar Eficiencia Operativa**  
+   - **Específico:** Unificar el proceso de consultas y generación de documentos en un panel único.  
+   - **Medible:** Alcanzar un 80% de adopción entre usuarios no técnicos de AutoZone durante el primer semestre de 2025.  
+   - **Alcanzable:** Mediante capacitación, buen diseño de UX y alineación con necesidades de negocio.  
+   - **Relevante:** Impacta en la satisfacción del equipo y reduce la dependencia de desarrolladores.  
+   - **Tiempo:** Implementación plena en un plazo de 6 meses.
+
+3. **Asegurar Confiabilidad y Seguridad**  
+   - **Específico:** Implementar logs, auditorías y acceso restringido (VPN, dominio) para minimizar accesos no autorizados.  
+   - **Medible:** Mantener menos de 1% de intentos fallidos de acceso por mes, según registros de auditoría.  
+   - **Alcanzable:** Definiendo roles claros y monitoreo constante.  
+   - **Relevante:** Protege información sensible y respalda la continuidad del negocio.  
    - **Tiempo:** 4 meses tras el despliegue en producción.
 
+4. **Soportar Escalabilidad**  
+   - **Específico:** Diseñar la infraestructura para que pueda ampliarse horizontal y verticalmente sin impacto en la eficiencia.  
+   - **Medible:** Atender incrementos de hasta un 50% en usuarios concurrentes sin incremento significativo en tiempos de respuesta.  
+   - **Alcanzable:** Usando GCP y mejores prácticas de arquitectura en la nube.  
+   - **Relevante:** Permite crecer con nuevas funcionalidades y servicios.  
+   - **Tiempo:** Validar escalabilidad en el primer año de operación del sistema.
+
 ---
+
+
