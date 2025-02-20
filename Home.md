@@ -115,8 +115,3 @@ El proyecto busca:
    - **Tiempo:** 4 meses tras el despliegue en producción.
 
 ---
-
-## 6. Organización del Documento
-
-Esta Wiki se estructura en secciones que abordan el **problema**, la **estrategia**, el **alcance** y la **responsabilidad** de cada área dentro de la oficina. La organización por apartados facilita la **comprensión** y **trazabilidad** del proyecto, además de ser un punto de referencia vivo para futuras actualizaciones y cambios.
-
