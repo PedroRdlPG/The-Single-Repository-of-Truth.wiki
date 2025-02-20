@@ -1,7 +1,5 @@
 # Wiki de la Oficina de Planeación y Desarrollo de Proyectos
 
-Este documento reúne la información esencial para describir la **Misión**, **Visión** y **Valores** de la oficina, la **estructura del equipo**, la **descripción y alcance** del proyecto en curso para nuestro socio (AutoZone), la **necesidad a resolver** y los **objetivos SMART**. De igual forma, se presenta de manera organizada la comprensión del problema y la justificación del proyecto.
-
 ---
 
 ## 1. Análisis y Descripción del Problema
